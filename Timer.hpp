@@ -23,39 +23,27 @@
 
 /************************************************************/
 
-template<typename Clock = std::chrono::steady_clock>
-class Timer
-{
+template <typename Clock = std::chrono::steady_clock> class Timer {
 public:
-  Timer () = default;
+  Timer() = default;
 
-  void
-  start ()
-  {
-    m_start = Clock::now ();
-  }
+  void start() { m_start = Clock::now(); }
 
-  void
-  stop ()
-  {
-    m_stop = Clock::now ();
-  }
+  void stop() { m_stop = Clock::now(); }
 
   [[nodiscard]]
-  double
-  getElapsedMs () const
-  {
+  double getElapsedMs() const {
     auto timeDelta = m_stop - m_start;
     double elapsedMs =
-      std::chrono::duration<double, std::milli> (timeDelta).count ();
+        std::chrono::duration<double, std::milli>(timeDelta).count();
 
     return elapsedMs;
   }
 
 private:
   using TimePoint = typename Clock::time_point;
-  TimePoint m_start {};
-  TimePoint m_stop {};
+  TimePoint m_start{};
+  TimePoint m_stop{};
 };
 
 /************************************************************/
