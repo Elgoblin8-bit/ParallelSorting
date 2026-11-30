@@ -1,7 +1,7 @@
 /*
-Author: Kenner Jimenez
-Description:  A parallel implementation of quicksort to show the challenges
-behind parallelizing sorting algorithms and ways it can be done.
+  Author: Kenner Jimenez
+  Description:  A parallel implementation of quicksort to show the challenges
+  behind parallelizing sorting algorithms and ways it can be done.
 */
 
 /*

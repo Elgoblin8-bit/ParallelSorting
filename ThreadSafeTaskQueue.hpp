@@ -12,7 +12,6 @@
 #include <stop_token>
 
 template <class T> class TaskQueue {
-
 public:
   void push(T value) {
     {
