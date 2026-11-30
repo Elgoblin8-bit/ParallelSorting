@@ -1,23 +1,29 @@
 # -------------------------------------------------------------------
-# 1. Compiled Binaries & Executables
+# Compiled Binaries & Executables
 # -------------------------------------------------------------------
 # Main application outputs
 *.exe
 *.out
 
 # -------------------------------------------------------------------
-# 2. Intermediate Object & Library Files
+# Intermediate Object & Library Files
 # -------------------------------------------------------------------
 *.o   
 *.DS_Store
 
 # -------------------------------------------------------------------
-# 3. Build Directories (Highly Recommended)
+# Build Directories 
 # -------------------------------------------------------------------
-# If you use out-of-source builds (e.g., cmake .. from a build folder)
 Build/
 
 # -------------------------------------------------------------------
-# 4. Build System & Generator Artifacts
+# IDE files
+# -------------------------------------------------------------------
+.idea/
+*.iml
+
+
+# -------------------------------------------------------------------
+# Build System & Generator Artifacts
 # -------------------------------------------------------------------
 Makefile
