@@ -9,6 +9,7 @@
 # 2. Intermediate Object & Library Files
 # -------------------------------------------------------------------
 *.o   
+*.DS_Store
 
 # -------------------------------------------------------------------
 # 3. Build Directories (Highly Recommended)
